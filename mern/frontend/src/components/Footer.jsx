@@ -30,7 +30,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-line py-5 text-center text-xs text-muted">© {new Date().getFullYear()} LOCAL STORE. All rights reserved.</div>
+      <div className="border-t border-line py-5 text-center text-xs text-muted">© 2025 LOCAL STORE. All rights reserved.</div>
     </footer>
   );
 }
