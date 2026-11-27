@@ -129,5 +129,5 @@ Full setup and API details: [`mern/README.md`](mern/README.md).
 
 ## Author
 
-**Ayush Sareen** — Full Stack Development Internship, Task 03.
+**Ayush Sareen** — Full Stack web Development Internship, Task 03.
 
